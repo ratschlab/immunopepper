@@ -4,7 +4,7 @@ mhctools
 numpy==1.26.4
 pandas==2.2.3
 psutil==6.1.0
-pyarrow==14.0.2
+pyarrow==26.0.1
 pyensembl==2.3.13
 pyspark
 pytest
